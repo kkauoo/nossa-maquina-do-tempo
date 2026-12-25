@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <title>Nossa Máquina do Tempo</title>
+  <link rel="icon" type="image/png" href="assets/imagens/coracao-undertale.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <div class="topline">
+      <span>NOSSA HISTÓRIA</span>
+      <span class="status"><span class="status-dot"></span> UMA HISTÓRIA EM ANDAMENTO</span>
+    </div>
+
+    <section id="intro" class="screen intro-screen">
+      <div class="intro-content">
+        <p class="eyebrow">UMA VIAGEM PELAS NOSSAS MEMÓRIAS</p>
+        <h1>Nossa Máquina<br>do Tempo</h1>
+        <div class="pixel-heart" aria-label="coração">
+          <img src="assets/imagens/coracao-undertale.png" alt="Coração de Undertale" class="heart-image">
+        </div>
+        <div class="dialogue intro-dialogue">
+          <p>Olá, meu bem!</p>
+          <p>Estou aqui para reafirmar o quanto você é especial para mim e a importância que teve na minha vida. Acredito que não conseguirei transmitir todo o amor que sinto por você através disso, mas espero que se sinta abraçada.</p>
+          <p>Fiz tudo com muito amor e carinho, para relembrar todos os nossos momentos até aqui!</p>
+          <p>Eu te amo e quero você para toda a minha vida. <img src="assets/imagens/coracao-undertale.png" alt="" class="heart-image inline-heart"></p>
+        </div>
+        <button id="startButton" class="menu-button primary-button">
+          <img src="assets/imagens/coracao-undertale.png" alt="" class="heart-image button-heart">
+          COMEÇAR A VIAGEM
+        </button>
+      </div>
+    </section>
+
+    <section id="chapterScreen" class="screen chapter-screen" hidden>
+      <div class="chapter-heading">
+        <p id="chapterNumber" class="eyebrow">CAPÍTULO 1</p>
+        <h2 id="chapterTitle">PAIXÃO À PRIMEIRA VISTA</h2>
+        <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
+        <p id="progressText" class="progress-text">1 / 5</p>
+      </div>
+
+      <div class="chapter-layout">
+        <figure class="photo-frame">
+          <img id="chapterPhoto" src="" alt="Fotografia da nossa lembrança">
+          <figcaption id="photoCaption">UMA LEMBRANÇA NOSSA</figcaption>
+        </figure>
+
+        <article class="dialogue chapter-dialogue">
+          <div class="dialogue-label">
+            <img src="assets/imagens/coracao-undertale.png" alt="" class="heart-image mini-heart">
+            KAUÃ
+          </div>
+          <div id="chapterText" class="chapter-text"></div>
+        </article>
+      </div>
+
+      <nav class="navigation" aria-label="Navegação da retrospectiva">
+        <button id="backButton" class="menu-button secondary-button">‹ VOLTAR</button>
+        <button id="nextButton" class="menu-button primary-button">PRÓXIMO ›</button>
+      </nav>
+    </section>
+
+    <section id="ending" class="screen ending-screen" hidden>
+      <p class="eyebrow">FIM DA RETROSPECTIVA</p>
+      <div class="pixel-heart big-heart">
+        <img src="assets/imagens/coracao-undertale.png" alt="Coração de Undertale" class="heart-image">
+      </div>
+      <h2>Apesar de tudo...</h2>
+      <div class="dialogue ending-dialogue">
+        <p>Essa história ainda está sendo escrita.</p>
+        <p>Obrigado por fazer parte da minha vida, meu amor. Que a gente ainda tenha incontáveis memórias para criar juntos.</p>
+        <p class="signature">Com amor, Kauã. <img src="assets/imagens/coracao-undertale.png" alt="" class="heart-image inline-heart"></p>
+      </div>
+      <button id="restartButton" class="menu-button primary-button">
+        <img src="assets/imagens/coracao-undertale.png" alt="" class="heart-image button-heart">
+        REVIVER A HISTÓRIA
+      </button>
+    </section>
+
+    <footer class="footer">
+      <span>FEITO COM AMOR POR KAUÃ</span>
+      <button id="musicButton" class="music-button" type="button" aria-pressed="false">♫ ATIVAR MÚSICA</button>
+    </footer>
+
+    <audio id="backgroundMusic" loop>
+      <source src="assets/musicas/undertale.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+</body>
+</html>

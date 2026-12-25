@@ -1,0 +1,2 @@
+As fotografias são configuradas no array chapters, no arquivo js/script.js.
+Os campos photo estão vazios para você inserir os caminhos ou links das imagens.
